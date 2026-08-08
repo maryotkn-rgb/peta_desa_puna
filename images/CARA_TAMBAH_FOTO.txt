@@ -1,0 +1,21 @@
+CARA MENAMBAHKAN FOTO BANGUNAN
+================================
+
+1. Simpan file foto (jpg/jpeg/png) di folder "images" ini.
+   Contoh: images/kantor_desa_puna.jpg
+
+2. Buka file: layers/fasilitas_3.js
+
+3. Cari baris lokasi/bangunan yang mau ditambahkan fotonya, contoh:
+   {"type":"Feature","properties":{"id":"1","nama":"Kantor Desa Puna","jenis":"Kantor Desa","keterangan":null,"foto":null}, ...}
+
+4. Ganti "foto":null menjadi "foto":"kantor_desa_puna.jpg"
+   (nama file harus SAMA PERSIS dengan nama file foto di folder images, termasuk huruf besar/kecil)
+
+5. Simpan, lalu buka index.html di browser. Klik lokasi tersebut di peta,
+   fotonya akan otomatis muncul di popup.
+
+Catatan:
+- Kalau nama file foto ada spasi, sebaiknya diganti garis bawah (_), misal "kantor desa.jpg" jadi "kantor_desa.jpg"
+- Format yang didukung: jpg, jpeg, png, gif, webp, avif, svg
+- Kalau "foto" masih null, baris "Foto" di popup tidak akan muncul (aman, tidak error)
